@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organika | Health & Wellness Shop • Café</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Jost:wght@400;600&family=Holtwood+One+SC&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    background-color: #f6f8ef;
+    color: #333;
+}
+
+header {
+    background-color: #fbf9eb;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+    font-family: 'Times New Roman', serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+nav a {
+    margin-left: 20px;
+    color: #627236;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: 'Nunito', sans-serif;
+}
+
+/* HERO SECTION */
+.hero {
+    background-image: url('organikabg.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% auto; 
+    background-position: top center;
+    width: 100%;
+    height: 300px;
+    text-align: center;
+    color: #fff;
+    padding: 120px 20px;
+}
+
+.hero h2 {
+    font-size: 44px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    text-align: center;
+    color: #3b2f2f; /* very dark brown */
+}
+
+.hero p {
+    font-size: 19px;
+    font-family: 'Nunito', sans-serif;
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+    color: #627236;
+}
+
+.btn {
+    background-color: #556b2f;
+    padding: 10px 25px;
+    margin-top: 20px;
+    display: inline-block;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-family: 'Nunito', sans-serif;
+}
+
+.section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #517450;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.product-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 22px;
+}
+
+.product-card p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 16px;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+ul.right-list {
+    list-style: none; /* removes bullets */
+    padding-left: 0;
+    margin: 0 auto 40px auto;
+    max-width: 500px; /* centers the block in the page */
+    text-align: right; /* aligns text inside each line to the right */
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.fancy {
+    font-family: 'Jost', sans-serif;
+    font-size: 2rem; /* slightly smaller */
+    color: #627236;  /* same green as More Goodies */
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #92b47c;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    font-family: 'Nunito', sans-serif;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="organika4.png" alt="Organika Logo" style="height:100px;">
+    <nav>
+        <a href="#shop">Shop</a>
+        <a href="#menu">Café Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+  <h2>Healthy Living Starts Here</h2>
+  <p>Explore our earth-friendly products, wholesome café treats, and organic wellness essentials — conveniently located at Bendor Park Centre, Polokwane.</p>
+  <a class="btn" href="#shop">Browse Store</a>
+</section>
+
+<section id="shop" class="section">
+    <h2 class="section-title">Shop Our Best Sellers</h2>
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="https://i.pinimg.com/1200x/18/0f/bb/180fbbb341b8607ec6e1778aaf3a6caa.jpg">
+            <h3>Vitamins & Supplements</h3>
+            <p>Premium wellness essentials naturally sourced.</p>
+            <p><strong>From R</strong></p>
+            <a class="btn" href="#">Shop Now</a>
+        </div>
+
+        <div class="product-card">
+            <img src="https://i.pinimg.com/736x/db/72/ec/db72ec9c5ce6172d10b1eb703f98afb1.jpg">
+            <h3>Organic Skincare</h3>
+            <p>Natural, chemical-free body and face care.</p>
+            <p><strong>From R</strong></p>
+            <a class="btn" href="#">Shop Now</a>
+        </div>
+
+        <div class="product-card">
+            <img src="https://i.pinimg.com/1200x/24/f1/17/24f117f574422feb0642b45ce914c5d5.jpg">
+            <h3>Herbal Teas</h3>
+            <p>Detoxifying, calming and energising blends.</p>
+            <p><strong>From R</strong></p>
+            <a class="btn" href="#">Shop Now</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="menu" class="section">
+    <h1 class="section-title">Café Menu</h1>
+
+    <p class="fancy"><b>Hot Drinks</b></p>
+    <ul class="right-list">
+        <li>Pistachio Latte ━━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Dirty Chai ━━━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Flat White ━━━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Cortado ━━━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Americano ━━━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Cappuccino ━━━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Caffé Latte ━━━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Caffé Mocha ━━━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Vanilla Latte ━━━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Mucho Spanish Latte ━━━━━━━━━━━━━━━━━ R</li>
+    </ul>
+
+    <p class="fancy"><b>Cold Drinks</b></p>
+    <ul class="right-list">
+        <li>Iced Pistachio Latte ━━━━━━━━━━━━━━━━ R</li>
+        <li>Iced Vanilla Latte ━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Iced Hazelnut Latte ━━━━━━━━━━━━━━━━━ R</li>
+        <li>Iced Caramel Latte ━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Iced Caffé Mocha ━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Iced Americano ━━━━━━━━━━━━━━━━━━━ R</li>
+    </ul>
+
+    <p class="fancy"><b>More Goodies</b></p>
+    <ul class="right-list">
+        <li>Quattro Muffin ━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Banana, Date & Nut Butter Muffin ━━━━━━━━━━ R</li>
+        <li>Chocolate Hazelnut Croissant ━━━━━━━━━━━━━ R</li>
+        <li>Caprese Toastie ━━━━━━━━━━━━━━━━━━ R</li>
+        <li>Avocado & Chickpea Sandwich ━━━━━━━━━━━━ R</li>
+        <li>Protein Smoothie Bowl ━━━━━━━━━━━━━━━━ R</li>
+        <li>Chunky Chicken Wrap ━━━━━━━━━━━━━━━ R</li>
+        <li>Honey Mustard Chicken Wrap ━━━━━━━━━━━━ R</li>
+    </ul>
+</section>
+
+<section id="about" class="section">
+    <h2 class="section-title">About Organika</h2>
+    <p style="text-align:center; max-width:700px; margin:auto; font-size:18px;">
+        Organika was created with one purpose - to access healthy alternatives.  
+        We've carefully chosen products and personalized care to support your journey to better health with eco-friendly alternatives, and wholesome food options that nurture your body and mind.  
+        Our goal is to inspire healthier habits and happier living. 
+    </p>
+</section>
+
+<section id="contact" class="section">
+    <h2 class="section-title">Find Us</h2>
+    <p style="text-align:center;">📍 Bendor Park Centre, Polokwane</p>
+    <p style="text-align:center;">📞 082 410 6733</p>
+    <p style="text-align:center;">📧 organika.health.wellness@gmail.com</p>
+</section>
+
+<footer>
+    <p> © 2025 Organika — Health & Wellness • Café</p>
+</footer>
+
+</body>
+</html>
